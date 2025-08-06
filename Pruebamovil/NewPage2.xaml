@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Pruebamovil.NewPage2"
+             Title="Acerca de SIGIE">
+
+
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="15">
+
+                <!-- Encabezado -->
+                <Label Text="SIGIE - Sistema de Gestión Empresarial"
+                   FontSize="24" FontAttributes="Bold"
+                   HorizontalOptions="Center" TextColor="DarkBlue"/>
+
+                <!-- Imagen representativa -->
+                <Image Source="sigie_logo.png"
+                   HeightRequest="150"
+                   Aspect="AspectFit"
+                   HorizontalOptions="Center"/>
+
+                <!-- Descripción -->
+                <Label Text="SIGIE es una aplicación de escritorio diseñada para optimizar la administración de recursos empresariales. Facilita la gestión de inventarios, empleados y procesos clave de manera eficiente."
+                   FontSize="16"
+                   TextColor="Black"
+                   LineBreakMode="WordWrap"
+                   HorizontalOptions="Fill"/>
+
+                <!-- Características clave -->
+                <Frame BorderColor="Gray" Padding="10" CornerRadius="10">
+                    <VerticalStackLayout>
+                        <Label Text="🔹 Características de SIGIE:"
+                           FontSize="18" FontAttributes="Bold"
+                           TextColor="DarkBlue"/>
+                        <Label Text="✔ Gestión de Inventarios"
+                           FontSize="16" TextColor="Black"/>
+                        <Label Text="✔ Administración de empleados"
+                           FontSize="16" TextColor="Black"/>
+                        <Label Text="✔ Reportes y análisis de datos"
+                           FontSize="16" TextColor="Black"/>
+                        <Label Text="✔ Seguridad y control de acceso"
+                           FontSize="16" TextColor="Black"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Botón para continuar --><!--
+                <Button Text="Continuar"
+                    FontSize="18"
+                    BackgroundColor="DarkBlue"
+                    TextColor="White"
+                    Clicked="OnContinueButtonClicked"/>-->
+
+
+
+            <Button Text="Volver a la Página Principal"
+        Clicked="OnBackToMainPageClicked"
+        HorizontalOptions="Center"
+        VerticalOptions="End"
+        BackgroundColor="Blue"
+        TextColor="White"/>
+
+
+        </VerticalStackLayout>
+        </ScrollView>
+
+
+</ContentPage>

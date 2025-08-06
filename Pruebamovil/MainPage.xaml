@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Pruebamovil.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a race car number eight" />
+
+            <Label
+                Text="Calculadora Angel David Garcia Garcia"
+                Style="{StaticResource Headline}"
+                SemanticProperties.Description="Level1"/>
+
+            <!-- Contenedor del campo de entrada y resultado -->
+            <HorizontalStackLayout Spacing="10">
+                <Entry x:Name="NumeroEntrada" Placeholder="Ingresa un número" Keyboard="Numeric" WidthRequest="150"/>
+                <Label x:Name="ResultadoLabel"    Style="{StaticResource Headline}"    Text="= " FontSize="24" />
+            </HorizontalStackLayout>
+
+
+            <!-- Botón continuar (en el centro) --><!--
+            <Button x:Name="BtnContinuar" Text="Continuar" 
+                WidthRequest="120" HeightRequest="50"
+                FontSize="18"
+                HorizontalOptions="Center"
+               />-->
+
+            <Button Text="Volver a la Página Principal"
+        Clicked="OnBackToMainPageClicked"
+        HorizontalOptions="Center"
+        VerticalOptions="End"
+        BackgroundColor="Blue"
+        TextColor="White"/>
+
+
+
+
+            <!-- Operadores en Horizontal -->
+            <HorizontalStackLayout>
+                <Button Text="+" Clicked="OnOperadorSeleccionado"/>
+                <Button Text="-" Clicked="OnOperadorSeleccionado"/>
+                <Button Text="X" Clicked="OnOperadorSeleccionado"/>
+                <Button Text="/" Clicked="OnOperadorSeleccionado"/>
+                <Button x:Name="BtnIgual" Text="=" Clicked="OnIgualClicked"   WidthRequest="50" HeightRequest="50"  FontSize="20" HorizontalOptions="Start" />
+            </HorizontalStackLayout>
+
+           
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
